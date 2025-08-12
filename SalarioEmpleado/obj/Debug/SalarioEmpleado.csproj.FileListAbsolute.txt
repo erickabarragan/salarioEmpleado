@@ -1,0 +1,7 @@
+C:\Users\erick\source\repos\SalarioEmpleado\bin\Debug\SalarioEmpleado.exe.config
+C:\Users\erick\source\repos\SalarioEmpleado\bin\Debug\SalarioEmpleado.exe
+C:\Users\erick\source\repos\SalarioEmpleado\bin\Debug\SalarioEmpleado.pdb
+C:\Users\erick\source\repos\SalarioEmpleado\obj\Debug\SalarioEmpleado.csproj.AssemblyReference.cache
+C:\Users\erick\source\repos\SalarioEmpleado\obj\Debug\SalarioEmpleado.csproj.CoreCompileInputs.cache
+C:\Users\erick\source\repos\SalarioEmpleado\obj\Debug\SalarioEmpleado.exe
+C:\Users\erick\source\repos\SalarioEmpleado\obj\Debug\SalarioEmpleado.pdb
